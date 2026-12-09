@@ -1,5 +1,3 @@
-# Guía para pacientes
+# Tu visita a Diagnóstico por Imágenes
 
-Video educativo sobre el ingreso por Secretaría y la visita a Radiología o Ecografía.
-
-Abrir index.html desde un servidor estático. El MP4 incluye voz y subtítulos integrados.
+Guía ilustrada de Ecografía, Radiología y Estudios contrastados. La página permite elegir un servicio y reproduce solo su capítulo. El MP4 completo incluye narración en español argentino y subtítulos integrados.
